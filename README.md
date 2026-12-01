@@ -270,6 +270,7 @@ O(2^N)       Exponential     Combinatorial Backtracking         0022-generate-pa
 | [1071-greatest-common-divisor-of-strings](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1137-n-th-tribonacci-number) |
 | [1140-stone-game-ii](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1140-stone-game-ii) |
+| [1201-ugly-number-iii](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1510-stone-game-iv](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1510-stone-game-iv) |
@@ -388,6 +389,7 @@ O(2^N)       Exponential     Combinatorial Backtracking         0022-generate-pa
 | [0209-minimum-size-subarray-sum](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0287-find-the-duplicate-number) |
+| [1201-ugly-number-iii](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -480,6 +482,7 @@ O(2^N)       Exponential     Combinatorial Backtracking         0022-generate-pa
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1201-ugly-number-iii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/parthmishra9942/DsaFromScratch/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/parthmishra9942/DsaFromScratch/tree/master/3411-maximum-subarray-with-equal-products) |
 ## String Matching
@@ -638,6 +641,7 @@ O(2^N)       Exponential     Combinatorial Backtracking         0022-generate-pa
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 ## Sweep Line
@@ -690,10 +694,12 @@ O(2^N)       Exponential     Combinatorial Backtracking         0022-generate-pa
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1201-ugly-number-iii](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1201-ugly-number-iii](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1201-ugly-number-iii) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -752,6 +758,14 @@ O(2^N)       Exponential     Combinatorial Backtracking         0022-generate-pa
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/parthmishra9942/DsaFromScratch/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
 
 
