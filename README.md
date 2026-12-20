@@ -130,6 +130,7 @@ O(2^N)       Exponential     Combinatorial Backtracking         0022-generate-pa
 | [2089-find-target-indices-after-sorting-array](https://github.com/parthmishra9942/DsaFromScratch/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/parthmishra9942/DsaFromScratch/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/parthmishra9942/DsaFromScratch/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/parthmishra9942/DsaFromScratch/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/parthmishra9942/DsaFromScratch/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/parthmishra9942/DsaFromScratch/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/parthmishra9942/DsaFromScratch/tree/master/2301-match-substring-after-replacement) |
@@ -714,6 +715,7 @@ O(2^N)       Exponential     Combinatorial Backtracking         0022-generate-pa
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2104-sum-of-subarray-ranges](https://github.com/parthmishra9942/DsaFromScratch/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/parthmishra9942/DsaFromScratch/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Bracket Sequences
 |  |
@@ -732,6 +734,7 @@ O(2^N)       Exponential     Combinatorial Backtracking         0022-generate-pa
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0739-daily-temperatures) |
+| [2104-sum-of-subarray-ranges](https://github.com/parthmishra9942/DsaFromScratch/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/parthmishra9942/DsaFromScratch/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Counting
 |  |
