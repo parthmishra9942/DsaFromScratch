@@ -286,6 +286,7 @@ O(2^N)       Exponential     Combinatorial Backtracking         0022-generate-pa
 | [0258-add-digits](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0415-add-strings) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -854,6 +855,10 @@ O(2^N)       Exponential     Combinatorial Backtracking         0022-generate-pa
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/parthmishra9942/DsaFromScratch/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
 
 
