@@ -291,6 +291,7 @@ O(2^N)       Exponential     Combinatorial Backtracking         0022-generate-pa
 | [0415-add-strings](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0415-add-strings) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0836-rectangle-overlap) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1137-n-th-tribonacci-number) |
@@ -328,6 +329,7 @@ O(2^N)       Exponential     Combinatorial Backtracking         0022-generate-pa
 | [0231-power-of-two](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/parthmishra9942/DsaFromScratch/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/parthmishra9942/DsaFromScratch/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/parthmishra9942/DsaFromScratch/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -573,6 +575,7 @@ O(2^N)       Exponential     Combinatorial Backtracking         0022-generate-pa
 | ------- |
 | [0100-same-tree](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0110-balanced-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1254-number-of-closed-islands) |
@@ -588,6 +591,7 @@ O(2^N)       Exponential     Combinatorial Backtracking         0022-generate-pa
 | ------- |
 | [0100-same-tree](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0100-same-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/parthmishra9942/DsaFromScratch/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/parthmishra9942/DsaFromScratch/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
